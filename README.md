@@ -1,13 +1,13 @@
 # Multilingual Speech & Text Feedback (English + Mandarin/Cantonese)
 
+A lightweight app that analyzes bilingual speech/text for **code-switching** and **fluency**.
+Users can paste text or upload short audio clips; the app transcribes speech, detects language segments (EN vs 中文), identifies approximate code-switch points, and produces interpretable metrics + structured JSON output.
+
 ## Live demo (v1 Streamlit)
 https://multilingualfeedbackapp-v1.streamlit.app/
 
 ## v2 Full-stack version
 See the `v2-fastapi` branch for a FastAPI backend + React frontend implementation.
-
-A lightweight app that analyzes bilingual speech/text for **code-switching** and **fluency**.
-Users can paste text or upload short audio clips; the app transcribes speech, detects language segments (EN vs 中文), identifies approximate code-switch points, and produces interpretable metrics + structured JSON output.
 
 ## Features
 - Text + audio input (audio → transcription via Whisper)
